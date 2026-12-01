@@ -1,0 +1,10 @@
+com\example\wallet\AmountRequest.class
+com\example\wallet\InsufficientFundsException.class
+com\example\wallet\TransferRequest.class
+com\example\wallet\WalletService.class
+com\example\wallet\AccountNotFoundException.class
+com\example\wallet\ApiExceptionHandler.class
+com\example\wallet\ApiExceptionHandler$ApiError.class
+com\example\wallet\AccountResponse.class
+com\example\wallet\WalletController.class
+com\example\wallet\WalletApplication.class
